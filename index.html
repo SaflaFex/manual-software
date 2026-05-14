@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Software</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">📘 Manual de Software</div>
+            <ul class="menu">
+                <li><a href="#" class="nav-link" data-page="inicio">Inicio</a></li>
+                <li><a href="#" class="nav-link" data-page="errores">Errores</a></li>
+                <li><a href="#" class="nav-link" data-page="bugs">Bugs</a></li>
+                <li><a href="#" class="nav-link" data-page="actualizacion">Actualización</a></li>
+                <li><a href="#" class="nav-link" data-page="compatibilidad">Compatibilidad</a></li>
+                <li><a href="#" class="nav-link" data-page="diagnostico">Diagnóstico</a></li>
+                <li><a href="#" class="nav-link" data-page="mantenimiento">Mantenimiento</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="main-content">
+        <!-- Página: Inicio -->
+        <section id="inicio" class="page active">
+            <div class="container">
+                <div class="hero">
+                    <h1>Manual de Software</h1>
+                    <p class="subtitle">Guía Completa sobre Errores, Mantenimiento y Soluciones de Software</p>
+                    <img src="https://togrowagencia.com/wp-content/uploads/2024/12/software.webp" alt="Manual de Software" class="hero-image">
+                </div>
+
+                <section class="intro-section">
+                    <h2>Bienvenido al Manual de Software</h2>
+                    <p>Este manual te proporciona información detallada sobre los aspectos más importantes del desarrollo y mantenimiento de software. Exploraremos los errores comunes hasta las estrategias de diagnósticos.</p>
+                </section>
+
+                <section class="topics-grid">
+                    <div class="topic-card" onclick="navigateTo('errores')">
+                        <div class="topic-icon">⚠️</div>
+                        <h3>Errores de Software</h3>
+                        <p>Conoce qué son los errores de software y cómo se originan</p>
+                        <button class="btn-card">Leer más</button>
+                    </div>
+
+                    <div class="topic-card" onclick="navigateTo('bugs')">
+                        <div class="topic-icon">💻🔂</div>
+                        <h3>Bug</h3>
+                        <p>Entiende qué es un bug y por qué es importante identificarlo</p>
+                        <button class="btn-card">Leer más</button>
+                    </div>
+
+                    <div class="topic-card" onclick="navigateTo('actualizacion')">
+                        <div class="topic-icon">🔄</div>
+                        <h3>Actualización de Software</h3>
+                        <p>Descubre la importancia de mantener tu software actualizado</p>
+                        <button class="btn-card">Leer más</button>
+                    </div>
+
+                    <div class="topic-card" onclick="navigateTo('compatibilidad')">
+                        <div class="topic-icon">💻📲</div>
+                        <h3>Compatibilidad</h3>
+                        <p>Aprende sobre la compatibilidad entre sistemas y dispositivos</p>
+                        <button class="btn-card">Leer más</button>
+                    </div>
+
+                    <div class="topic-card" onclick="navigateTo('diagnostico')">
+                        <div class="topic-icon">🔍</div>
+                        <h3>Diagnóstico de Errores</h3>
+                        <p>Domina las técnicas para diagnosticar problemas de software</p>
+                        <button class="btn-card">Leer más</button>
+                    </div>
+
+                    <div class="topic-card" onclick="navigateTo('mantenimiento')">
+                        <div class="topic-icon">🔧</div>
+                        <h3>Mantenimiento Correctivo</h3>
+                        <p>Conoce cómo reparar y solucionar problemas existentes</p>
+                        <button class="btn-card">Leer más</button>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <!-- Página: Errores de Software -->
+        <section id="errores" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>⚠️ Errores de Software</h1>
+                    <button class="btn-back" onclick="navigateTo('inicio')">← Volver al Inicio</button>
+                </div>
+
+                <div class="content-section">
+                    <div class="content-text">
+                        <h2>¿Qué son los Errores de Software?</h2>
+                        <p>En el desarrollo de este manual, entiendo los errores de software como fallos que ocurren cuando un programa no funciona como debería. Estos problemas pueden originarse por múltiples causas, como fallas en el código, configuraciones incorrectas del sistema o conflictos con otros programas.</p>
+                        
+                        <h3>Características principales:</h3>
+                        <ul>
+                            <li><strong>Bloqueos:</strong> El programa se congela y deja de responder</li>
+                            <li><strong>Cierres inesperados:</strong> La aplicación se cierra sin previo aviso</li>
+                            <li><strong>Lentitud:</strong> El programa responde de manera lenta</li>
+                            <li><strong>Comportamiento anómalo:</strong> El software no realiza las funciones esperadas</li>
+                        </ul>
+
+                        <h3>Impacto en el usuario:</h3>
+                        <p>Estos errores afectan directamente la experiencia del usuario, reduciendo la productividad y generando frustración. Por esta razón, identificar y corregir estos problemas es fundamental.</p>
+                    </div>
+
+                    <div class="content-image">
+                        <img src="https://www.testingit.com.mx/hubfs/errores%20de%20software-Testing-IT.jpg" alt="Errores de Software">
+                        <p class="image-caption">Imagen de ejemplo </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Página: Bug -->
+        <section id="bugs" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>🐛 Bug</h1>
+                    <button class="btn-back" onclick="navigateTo('inicio')">← Volver al Inicio</button>
+                </div>
+
+                <div class="content-section">
+                    <div class="content-text">
+                        <h2>¿Qué es un Bug?</h2>
+                        <p>Un bug es un defecto interno en el software que provoca un comportamiento incorrecto. Técnicamente, se trata de una falla en la lógica de programación o en la ejecución de instrucciones.</p>
+                        
+                        <h3>Tipos de Bugs:</h3>
+                        <ul>
+                            <li><strong>Bugs leves:</strong> Apenas se notan y no afectan significativamente el funcionamiento</li>
+                            <li><strong>Bugs críticos:</strong> Impiden completamente el uso de una aplicación</li>
+                            <li><strong>Bugs de lógica:</strong> El programa hace algo diferente a lo intended</li>
+                            <li><strong>Bugs de seguridad:</strong> Vulnerabilidades que pueden ser explotadas</li>
+                        </ul>
+
+                        <h3>Importancia de la identificación:</h3>
+                        <p>La identificación y corrección de bugs es fundamental en el mantenimiento de sistemas. Un bug no detectado puede afectar a miles de usuarios y comprometer la integridad del sistema.</p>
+                    </div>
+
+                    <div class="content-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBwZxJN9CZ1KtaOFr3kuoS-BznlJexXc54Rg&s" alt="Bugs en Código">
+                        <p class="image-caption">Imagen de ejemplo: Identificación de bugs</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Página: Actualización de Software -->
+        <section id="actualizacion" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>🔄 Actualización de Software</h1>
+                    <button class="btn-back" onclick="navigateTo('inicio')">← Volver al Inicio</button>
+                </div>
+
+                <div class="content-section">
+                    <div class="content-text">
+                        <h2>Importancia de las Actualizaciones</h2>
+                        <p>Considero que las actualizaciones son una parte esencial para el buen funcionamiento de cualquier programa, ya que no solo agregan nuevas funciones, sino que también corrigen errores existentes.</p>
+                        
+                        <h3>¿Qué incluye una actualización?</h3>
+                        <ul>
+                            <li><strong>Parches de seguridad:</strong> Cierran vulnerabilidades de seguridad</li>
+                            <li><strong>Mejoras de rendimiento:</strong> Optimizan la velocidad y eficiencia</li>
+                            <li><strong>Nuevas funciones:</strong> Agregan capacidades adicionales</li>
+                            <li><strong>Solución de incompatibilidades:</strong> Compatibilidad con nuevos sistemas</li>
+                        </ul>
+
+                        <h3>Beneficios clave:</h3>
+                        <p>Las actualizaciones ayudan a prevenir fallos futuros, mantienen el software seguro y garantizan el mejor rendimiento posible. Nunca debes ignorar una actualización de software importante.</p>
+                    </div>
+
+                    <div class="content-image">
+                        <img src="https://s2.elespanol.com/2018/10/05/actualidad/actualidad_343230312_130321101_1024x576.jpg"Actualización de Software">
+                        <p class="image-caption">Imagen de ejemplo: Proceso de actualización</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Página: Compatibilidad -->
+        <section id="compatibilidad" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>🔗 Compatibilidad</h1>
+                    <button class="btn-back" onclick="navigateTo('inicio')">← Volver al Inicio</button>
+                </div>
+
+                <div class="content-section">
+                    <div class="content-text">
+                        <h2>¿Qué es la Compatibilidad?</h2>
+                        <p>La compatibilidad es un factor clave que influye directamente en la aparición de errores. En este manual la entiendo como la capacidad que tiene un software para ejecutarse correctamente en distintos sistemas o dispositivos.</p>
+                        
+                        <h3>Tipos de compatibilidad:</h3>
+                        <ul>
+                            <li><strong>Compatibilidad de Sistema Operativo:</strong> Windows, Mac, Linux, etc.</li>
+                            <li><strong>Compatibilidad de Hardware:</strong> Procesador, memoria RAM, gráficos</li>
+                            <li><strong>Compatibilidad de Versión:</strong> Compatibilidad con versiones anteriores o posteriores</li>
+                            <li><strong>Compatibilidad de Librerías:</strong> Requisitos de dependencias externas</li>
+                        </ul>
+
+                        <h3>Consecuencias de incompatibilidad:</h3>
+                        <p>Cuando un programa no es compatible con el sistema operativo o el hardware, es muy probable que genere fallos o que simplemente no funcione. Esto puede incluir desde errores leves hasta la imposibilidad total de ejecutar la aplicación.</p>
+                    </div>
+
+                    <div class="content-image">
+                        <img src="https://wiccomshop.com/cdn/shop/articles/Win10_Win11_388c6fb7-137c-48f3-913b-298d1abdc208.jpg?v=1750389163&width=561" alt="Compatibilidad de Sistemas">
+                        <p class="image-caption">Imagen de ejemplo: Compatibilidad entre sistemas</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Página: Diagnóstico de Errores -->
+        <section id="diagnostico" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>🔍 Diagnóstico de Errores</h1>
+                    <button class="btn-back" onclick="navigateTo('inicio')">← Volver al Inicio</button>
+                </div>
+
+                <div class="content-section">
+                    <div class="content-text">
+                        <h2>Proceso de Diagnóstico</h2>
+                        <p>El diagnóstico es uno de los pasos más importantes al momento de solucionar problemas. Consiste en analizar cuidadosamente el error, interpretar mensajes del sistema y revisar configuraciones para encontrar la causa exacta del fallo.</p>
+                        
+                        <h3>Pasos para diagnosticar:</h3>
+                        <ol>
+                            <li><strong>Documentar el problema:</strong> Anota cuándo ocurre y bajo qué condiciones</li>
+                            <li><strong>Revisar mensajes de error:</strong> Lee cuidadosamente los mensajes del sistema</li>
+                            <li><strong>Analizar logs:</strong> Examina los archivos de registro del software</li>
+                            <li><strong>Verificar configuración:</strong> Comprueba que los parámetros sean correctos</li>
+                            <li><strong>Reproducir el error:</strong> Intenta repetir el problema de manera controlada</li>
+                        </ol>
+
+                        <h3>Herramientas de diagnóstico:</h3>
+                        <p>Existen múltiples herramientas que facilitan el diagnóstico: monitores de rendimiento, debuggers, analizadores de logs y software especializado para cada plataforma.</p>
+                        
+                        <h3>Importancia:</h3>
+                        <p>Sin un buen diagnóstico, cualquier solución aplicada puede ser incorrecta o temporal. Un diagnóstico preciso es la base para una solución efectiva.</p>
+                    </div>
+
+                    <div class="content-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRszWqGoHX-DLl65c0BfppgqlgA9qROvaWxbQ&s" alt="Diagnóstico de Errores">
+                        <p class="image-caption">Imagen de ejemplo: Busqueda y diagnóstico</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Página: Mantenimiento Correctivo -->
+        <section id="mantenimiento" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>🔧 Mantenimiento Correctivo</h1>
+                    <button class="btn-back" onclick="navigateTo('inicio')">← Volver al Inicio</button>
+                </div>
+
+                <div class="content-section">
+                    <div class="content-text">
+                        <h2>¿Qué es el Mantenimiento Correctivo?</h2>
+                        <p>El mantenimiento correctivo lo veo como la acción que se realiza cuando el problema ya existe. Técnicamente, implica aplicar soluciones específicas para reparar el error, ya sea mediante ajustes, reinstalación de programas o actualizaciones, con el objetivo de restablecer el funcionamiento normal del software.</p>
+                        
+                        <h3>Tipos de soluciones correctivas:</h3>
+                        <ul>
+                            <li><strong>Ajustes de configuración:</strong> Modificar parámetros para resolver el problema</li>
+                            <li><strong>Reinstalación:</strong> Desinstalar y volver a instalar el software</li>
+                            <li><strong>Actualización de parches:</strong> Aplicar updates específicos de seguridad</li>
+                            <li><strong>Reparación de archivos:</strong> Recuperar o reemplazar archivos corruptos</li>
+                            <li><strong>Modificación de código:</strong> Cambios en el código fuente para corregir bugs</li>
+                        </ul>
+
+                        <h3>Proceso de mantenimiento correctivo:</h3>
+                        <ol>
+                            <li>Diagnóstico completo del problema</li>
+                            <li>Planificación de la solución</li>
+                            <li>Implementación de la solución</li>
+                            <li>Pruebas exhaustivas</li>
+                            <li>Validación y confirmación de que el problema está resuelto</li>
+                        </ol>
+
+                        <h3>Objetivo final:</h3>
+                        <p>El objetivo del mantenimiento correctivo es restablecer el funcionamiento normal del software lo antes posible, minimizando el impacto en los usuarios y previniendo futuros problemas similares.</p>
+                    </div>
+
+                    <div class="content-image">
+                        <img src="https://sossistemas.com.co/wp-content/uploads/2017/02/mantenimiento-correctivo-computadores-portatiles-laptop-pc-manizales-sos-sistemas-colombia-1920-opt.jpg" alt="Mantenimiento Correctivo">
+                        <p class="image-caption">Imagen de ejemplo: Proceso de mantenimiento</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Manual de Software. Todos los derechos reservados.</p>
+            <p>Guía completa sobre errores, diagnóstico y mantenimiento de software.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
